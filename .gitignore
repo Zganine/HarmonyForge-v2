@@ -1,0 +1,7 @@
+build/
+dist/
+*.so
+*.zip
+*.mid
+*.wav
+__pycache__/

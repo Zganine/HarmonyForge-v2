@@ -1,0 +1,13 @@
+HarmonyForge v2 - installation sur Akai Force / MPC (MPC OS 3.10.1+)
+
+1. Sauvegardez votre projet avant de tester (plugin tiers sans protection anti-crash).
+2. Force : Preferences > Enhancements (Beta) > activez Enable Enhancements
+   et External Plugin Support.
+3. Copiez le dossier "Zganine - VST - HarmonyForge" dans un dossier nomme
+   exactement "VST2 Plugins" a la racine d'une cle USB ou carte SD.
+4. Branchez la cle, redemarrez la Force, chargez HarmonyForge depuis le
+   navigateur (External Plugins) sur une piste instrument.
+5. Sequence de 8 mesures, tempo du projet = tempo suggere du style, Play.
+
+Fichiers MIDI : dossier midi/ (pack pret a importer + generateur Python).
+Voir README.md pour le detail.
